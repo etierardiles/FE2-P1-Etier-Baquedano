@@ -1,0 +1,14 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.img{
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    background-color: #0da7da;
+    border: 1px solid white;
+}
+.img-smartwatch{
+    width: 100%;   
+}
